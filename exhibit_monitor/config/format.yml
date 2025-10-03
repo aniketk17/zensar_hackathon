@@ -1,0 +1,25 @@
+file_formats:
+  - name: "Customer Data Type A"
+    # Regex pattern to identify the file. This matches files like A.txt, A_20251003.txt, etc.
+    fileNamePattern: "^A.*\\.txt$"
+    timeToArrive: "23:30"
+    outfileName: "output/a.out.txt"
+    fields:
+      - name: "customername"
+        maxlength: 80
+      - name: "address"
+        maxlength: 120
+      - name: "ordervalue"
+        maxlength: 10
+
+  - name: "Inventory Data Type B"
+    fileNamePattern: "^B_inventory.*\\.csv$"
+    timeToArrive: "18:00"
+    outfileName: "output/b_inventory_out.txt"
+    fields:
+      - name: "product_id"
+        maxlength: 15
+      - name: "stock_count"
+        maxlength: 5
+      - name: "warehouse_location"
+        maxlength: 30

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+
+# Virtual environment
+virt
+vl
+env/
+venv/
+.venv/
+
+# Database
+exhibit_monitor.db
+
+# Output and processed files
+output/
+error.txt
+processed_files/
+
+# IDE-specific files
+.vscode/
+.cursor/
+.idea/
